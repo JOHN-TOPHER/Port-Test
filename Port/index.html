@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style.css" />
+        <title>Document</title>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        />
+        <link
+            rel="stylesheet"
+            href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+        />
+    </head>
+    <body>
+        <header class="header">
+            <a href="#home" class="logo">Chris <span>Topher</span></a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">
+                <i class="bx bx-menu"></i>
+            </button>
+
+            <nav class="navbar" id="navbar">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#certificates">Certificates</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="intro" id="intro">
+                <div class="intro-content">
+                    <h1 class="intro-title">Chris Topher</h1>
+                    <p class="intro-subtitle">Student Developer</p>
+                    <p class="intro-text">
+                        Building clean, fast, and friendly web experiences with modern frontend techniques.
+                    </p>
+                    <a href="#home" class="btn primary">Explore My Work</a>
+                </div>
+                <div class="intro-scroll">
+                    <p>Scroll to explore</p>
+                    <div class="scroll-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 5v10M12 19v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
+            <section class="home" id="home">
+                <div class="home-content">
+                    <p class="eyebrow">Student Developer</p>
+                    <h1>Hi, I'm <span>Topher</span></h1>
+                    <h2>Building clean, fast, and friendly web experiences.</h2>
+                    <p class="lead">
+                        I focus on modern frontend work, accessible UI, and performance
+                        basics. I enjoy turning ideas into sharp, usable interfaces.
+                    </p>
+
+                    <div class="btn-group">
+                        <a href="#projects" class="btn primary">View Projects</a>
+                        <a href="#contact" class="btn ghost">Contact</a>
+                    </div>
+
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>12+</h3>
+                            <p>Projects built</p>
+                        </div>
+                        <div class="stat">
+                            <h3>3</h3>
+                            <p>Hackathons</p>
+                        </div>
+                        <div class="stat">
+                            <h3>2+</h3>
+                            <p>Years learning</p>
+                        </div>
+                    </div>
+
+                    <div class="social-icons">
+                        <a href="#" aria-label="GitHub">
+                            <i class="bx bxl-github"></i>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <i class="bx bxl-linkedin-square"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <i class="bx bxl-instagram-alt"></i>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <i class="bx bxl-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="home-img">
+                    <img src="img.jpg" alt="Topher portrait" />
+                    <div class="badge">
+                        <span>Open to internships</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about" id="about">
+                <div class="section-title">
+                    <h2>About</h2>
+                    <p>My story and the tools I work with.</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <h3>Who I am</h3>
+                        <p>
+                            I am a student developer focused on HTML, CSS, and JavaScript. I
+                            care about readability, structure, and a smooth user experience.
+                        </p>
+                    </div>
+                    <div class="about-card">
+                        <h3>What I use</h3>
+                        <ul class="skills">
+                            <li>HTML5 and semantic layout</li>
+                            <li>Modern CSS and responsive design</li>
+                            <li>JavaScript and small UI interactions</li>
+                            <li>Git and clean project structure</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="stack" id="stack">
+                <div class="section-title">
+                    <h2>Tech Stack</h2>
+                    <p>Languages and tools I work with.</p>
+                </div>
+                <div class="stack-grid">
+                    <div class="stack-card">
+                        <i class="fa-brands fa-html5 stack-icon" aria-hidden="true"></i>
+                        <p>HTML5</p>
+                    </div>
+                    <div class="stack-card">
+                        <i class="fa-brands fa-css3-alt stack-icon" aria-hidden="true"></i>
+                        <p>CSS3</p>
+                    </div>
+                    <div class="stack-card">
+                        <i class="fa-brands fa-js stack-icon" aria-hidden="true"></i>
+                        <p>JavaScript</p>
+                    </div>
+                    <div class="stack-card">
+                        <i class="fa-brands fa-arduino stack-icon" aria-hidden="true"></i>
+                        <p>Arduino</p>
+                    </div>
+                    <div class="stack-card">
+                        <i class="fa-brands fa-git-alt stack-icon" aria-hidden="true"></i>
+                        <p>Git</p>
+                    </div>
+                    <div class="stack-card">
+                        <i class="fa-brands fa-github stack-icon" aria-hidden="true"></i>
+                        <p>GitHub</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="projects" id="projects">
+                <div class="section-title">
+                    <h2>Projects</h2>
+                    <p>Recent builds and experiments.</p>
+                </div>
+                <div class="card-grid">
+                    <article class="card project">
+                        <div class="tag">Frontend</div>
+                        <h3>Portfolio Revamp</h3>
+                        <p>New layout system with responsive grid and motion.</p>
+                        <a href="#" class="text-link">View Case</a>
+                    </article>
+                    <article class="card project">
+                        <div class="tag">JavaScript</div>
+                        <h3>Study Timer</h3>
+                        <p>Pomodoro app with clean UI and local storage.</p>
+                        <a href="#" class="text-link">View Case</a>
+                    </article>
+                    <article class="card project">
+                        <div class="tag">UI</div>
+                        <h3>Recipe Finder</h3>
+                        <p>Search and filter UI with card layout and tags.</p>
+                        <a href="#" class="text-link">View Case</a>
+                    </article>
+                </div>
+            </section>
+
+            <section class="certificates" id="certificates">
+                <div class="section-title">
+                    <h2>Certificates</h2>
+                    <p>Proof of learning and completed programs.</p>
+                </div>
+                <div class="certificates-grid">
+                    <article class="card certificate">
+                        <img src="img.jpg" alt="Responsive Web Design certificate" />
+                        <div class="tag">Frontend</div>
+                        <h3>Responsive Web Design</h3>
+                        <p>freeCodeCamp - 2025</p>
+                        <a href="#" class="text-link">View Certificate</a>
+                    </article>
+                    <article class="card certificate">
+                        <img src="img.jpg" alt="JavaScript Algorithms certificate" />
+                        <div class="tag">JavaScript</div>
+                        <h3>JavaScript Algorithms</h3>
+                        <p>freeCodeCamp - 2025</p>
+                        <a href="#" class="text-link">View Certificate</a>
+                    </article>
+                    <article class="card certificate">
+                        <img src="img.jpg" alt="UI Design Basics certificate" />
+                        <div class="tag">UI</div>
+                        <h3>UI Design Basics</h3>
+                        <p>Coursera - 2024</p>
+                        <a href="#" class="text-link">View Certificate</a>
+                    </article>
+                    <article class="card certificate">
+                        <img src="img.jpg" alt="React Fundamentals certificate" />
+                        <div class="tag">React</div>
+                        <h3>React Fundamentals</h3>
+                        <p>Scrimba - 2025</p>
+                        <a href="#" class="text-link">View Certificate</a>
+                    </article>
+                    <article class="card certificate">
+                        <img src="img.jpg" alt="Web Performance certificate" />
+                        <div class="tag">Performance</div>
+                        <h3>Web Performance</h3>
+                        <p>Udemy - 2025</p>
+                        <a href="#" class="text-link">View Certificate</a>
+                    </article>
+                    <article class="card certificate">
+                        <img src="img.jpg" alt="Advanced CSS Layouts certificate" />
+                        <div class="tag">CSS</div>
+                        <h3>Advanced CSS Layouts</h3>
+                        <p>Frontend Masters - 2024</p>
+                        <a href="#" class="text-link">View Certificate</a>
+                    </article>
+                </div>
+                <div class="documentary">
+                    <div class="documentary-copy">
+                        <h3>Documentaries & Talks</h3>
+                        <p>
+                            A short list of documentaries and talks that shaped how I think
+                            about design, technology, and product.
+                        </p>
+                    </div>
+                    <ul class="documentary-list">
+                        <li><span>Abstract: The Art of Design</span> - Netflix</li>
+                        <li><span>Design Disruptors</span> - InVision</li>
+                        <li><span>Clean Code</span> - Uncle Bob talk</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="contact" id="contact">
+                <div class="section-title">
+                    <h2>Contact</h2>
+                    <p>Have a project? Lets talk.</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <h3>Lets build together</h3>
+                        <p>Email me and I will reply quickly.</p>
+                        <a class="btn primary" href="mailto:hello@example.com">
+                            hello@example.com
+                        </a>
+                    </div>
+                    <form class="contact-form">
+                        <label>
+                            Name
+                            <input type="text" name="name" placeholder="Your name" />
+                        </label>
+                        <label>
+                            Email
+                            <input type="email" name="email" placeholder="you@email.com" />
+                        </label>
+                        <label>
+                            Message
+                            <textarea name="message" rows="4" placeholder="Tell me about your project"></textarea>
+                        </label>
+                        <button class="btn primary" type="submit">Send message</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Copyright 2026 Chris Topher. All rights reserved.</p>
+            <div class="social-icons">
+                <a href="#" aria-label="GitHub">
+                    <i class="bx bxl-github"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                    <i class="bx bxl-linkedin-square"></i>
+                </a>
+                <a href="#" aria-label="Instagram">
+                    <i class="bx bxl-instagram-alt"></i>
+                </a>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
